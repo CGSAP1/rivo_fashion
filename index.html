@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivo</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+</head>
+<body>
+    <header>
+        <div class="two-col">
+                <div class="header-logo">
+                    <a href="./index.html"><img src="./assets/images/Rivo.png" alt="Rivo Logo"></a>
+                </div> 
+                <div class="col">
+                <nav class="header-nav">
+                    <ul class="header-nav-list">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="./pages/contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div class="col">
+                <div class="header-check-out">
+                    <a href="#"><img src="./assets/images/shoppingbtn.png" alt="Check out page"></a>
+                </div>
+                    <button type="submit" class="header-log-in">
+                        LogIn
+                    </button>
+                <div class="modal-login" id="modalLogin">
+                        <form id="loginContent">
+                            <span class="close-modal">Rivo</span>
+                            <label for="username">Username</label>
+                            <input 
+                                type="text"
+                                placeholder="Enter Username"
+                                name="username"
+                                id="username"
+                                required>
+
+                            <label for="password">Password</label>
+                            <input 
+                                type="password" 
+                                placeholder="Enter Password"
+                                name="password" 
+                                id="password"
+                                required>
+
+                            <button type="submit" class="inside-login">Login</button>
+                            <label for="remember"> Remember me?
+                                <input type="checkbox" checked="checked" name="remember" id="remember">
+                            </label>
+                        </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="index-section-one">
+            <div class="index-right-side-text">
+            <h1>Discover and Find Your Own Fashion!</h1>
+            <p>Explore our curated collection of stylish <br>
+               clothing and accessories tailored to your <br> 
+               unique taste.</p>
+            <button class="section-one-button">
+                Explore now
+            </button>
+            </div> 
+            <div class="index-left-side-images">
+                <div class=" index-green-bg">
+                    <div class="index-section-one-lady">
+                        <img src="./assets/images/front-pagelady.png" alt="Front page lady" id="section-one-lady">
+                    </div>
+                    <div class="index-section-one-upper">
+                        <img src="./assets/images/griddecalupper.png" alt="Grid Decal">
+                    </div>
+                    <div class="index-section-one-lower">
+                        <img src="./assets/images/griddecalupper.png" alt="Grid Decal">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="index-section-two">
+            <div class="section-two-inner">
+                <div class="section-two-top-text">
+                    <h2>Best Selling</h2>
+                        <p>Get in on the trend with our curated selection of best-selling styles.</p>
+                    
+                </div>
+                <div class="section-two-cards">
+                    <div class="section-two-outfit">
+                        <div class="outfit-one">
+                        <img src="./assets/images/outfitone.png" alt="Regular Fit Long Sleeve Top">
+                        </div>
+                        <p>Regular Fit Long Sleeve Top</p>
+                        <div class="item-price">
+                            <p>$35.99</p>
+                            <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                            <div class="item-rating">
+                            <p>5.0</p> 
+                            <img src="./assets/images/starrating.png" alt="Star rating">
+                            </div>
+                        </div> 
+                    </div>
+
+                    <div class="section-two-outfit">
+                        <div class="outfit-two">
+                        <img src="./assets/images/outfittwo.png" alt="Black Crop Tailored Jacket">
+                        </div>
+                        <p>Black Crop Tailored Jacket</p>
+                        <div class="item-price">
+                            <p>$62.99</p>
+                            <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                            <div class="item-rating">
+                                <p>4.9</p>
+                                <img src="./assets/images/starrating.png" alt="Star rating">
+                            </div>
+                        </div> 
+                    </div>
+                    
+                    <div class="section-two-outfit">
+                        <div class="outfit-three">
+                        <img src="./assets/images/outfitthree.png" alt="Textured Sunset Shirt">
+                        </div>
+                        <p>Textured Sunset Shirt</p>
+                        <div class="item-price">
+                            <p>$49.99</p>
+                            <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                            <div class="item-rating">
+                                <p>5.0</p>
+                                <img src="./assets/images/starrating.png" alt="Star rating">
+                            </div>
+                        </div>
+                    </div> 
+                </div>
+                <div class="index-see-all">
+                    <a href="#">See All<img src="./assets/images/seeallarrow.png" alt="See All Arrow"></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="index-section-three">
+            <div class="section-three-top-text">
+                <h2>Our products</h2>
+                <div class="section-three-categories">
+                    <button id="saleButton">Sale</button>
+                    <button id="hotButton">Hot</button>
+                    <button id="newButton">New Arrivals</button>
+                    <button id="accButton">Accessories</button>
+                </div>
+            </div>
+            <section id="saleSection" class="subsection">
+                <p>Coming Soon!</p>
+            </section>
+            <section id="newSection" class="subsection">
+                <p>Coming Soon!</p>
+            </section>
+            <section id="accSection" class="subsection">
+                <p>Coming Soon!</p>
+            </section>
+            <div class="section-three-images" id="sectionThreeContent">
+                <div class="section-three-outfit-one">
+                    <div>
+                        <img src="./assets/images/spreadcollarshirt.png" alt="Spread Collar Shirt">
+                    </div>
+                    <p>Spread Collar Shirt</p>
+                     <div class="item-price">
+                        <p>$48.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>5.0</p>
+                     <img src="./assets/images/starrating.png" alt="Star rating">
+                    </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-two">
+                    <div>
+                        <img src="./assets/images/whitesolidformalshirt.png" alt="White Solid Formal Shirt">
+                    </div>
+                    <p>White Solid Formal Shirt</p>
+                     <div class="item-price">
+                        <p>39.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>4.9</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-three">
+                    <div>
+                        <img src="./assets/images/shineonmeblouse.png" alt="Shine On Me Blouse">
+                    </div>
+                    <p>Shine On Me Blouse</p>
+                     <div class="item-price">
+                        <p>$42.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>4.8</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-four">
+                    <div>
+                        <img src="./assets/images/graysolidpaddedjacket.png" alt="Gray Solid Padded Jacket">
+                    </div>
+                    <p>Gray Solid Padded Jacket</p>
+                     <div class="item-price">
+                        <p>$32.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>4.7</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-five">
+                    <div>
+                        <img src="./assets/images/printedlooset-shirt.png" alt="Printed Loose T-shirt">
+                    </div>
+                    <p>Printed Loose T-shirt</p>
+                     <div class="item-price">
+                        <p>$39.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>5.0</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-six">
+                    <div>
+                        <img src="./assets/images/summerwindcropshirt.png" alt="Summer Wind Crop Shirt">
+                    </div>
+                    <p>Summer Wind Crop Shirt</p>
+                     <div class="item-price">
+                        <p>$39.99</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>5.0</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                        </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-seven">
+                    <div>
+                        <img src="./assets/images/tailoredjacket.png" alt="Tailored Jacket">
+                    </div>
+                    <p>Tailored Jacket</p>
+                     <div class="item-price">
+                        <p>$46.00</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>4.9</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                    </div>
+                    </div> 
+                </div>
+
+                <div class="section-three-outfit-eight">
+                    <div class="section-three-outfit-eight-image">
+                        <img src="./assets/images/solidroundneckt-shirt.png" alt="Solid Round Neck T-shirt">
+                    </div>
+                    <p>Solid Round Neck T-shirt</p>
+                     <div class="item-price">
+                        <p>$36.00</p>
+                        <img src="./assets/images/section-twodivider.png" alt="Section Two Divider">
+                        <div class="item-rating">
+                        <p>5.0</p>
+                        <img src="./assets/images/starrating.png" alt="Star rating">
+                    </div>
+                    </div> 
+                </div>
+            </div>
+        </section>
+
+        <section class="index-section-four">
+            <div class="section-four-call-out">
+                <div class="section-four-left-images">
+                    <img src="./assets/images/Rectangle.png" alt="Rectangle">
+                    <img src="./assets/images/sectionfourimage.png" alt="Woman in Green Jacket">
+                    <img src="./assets/images/griddecalupper.png" alt="Grid Decal">
+                </div>
+                <div class="section-four-right-text">
+                    <h2>Exclusive offer</h2>
+                    <p>Unlock the ultimate style upgrade with our exclusive <br> offer
+                    Enjoy savings of up to 40% off on our latest New <br> Arrivals.</p>
+                    <div class="countdowns">
+                        <div class="countdown">
+                            <p id="days">06</p>
+                            <p>Days</p>
+                            <p class="countdownEnd">B</p>
+                        </div>
+                        <div class="countdown">
+                            <p id="hours">18</p>
+                            <p>Hours</p>
+                            <p class="countdownEnd">U</p>
+                        </div>
+                        <div class="countdown">
+                            <p id="minutes">48</p>
+                            <p>Minutes</p>
+                            <p class="countdownEnd">Y</p>
+                        </div>
+                    </div>
+                    <div class="section-four-buy-now">
+                        <a href="#">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="index-section-five">
+            <div class="section-five-content">
+            <div class="section-five-top-text">
+                <h2>Designer Clothes For You</h2>
+                <p>Immerse yourself in the world of luxury fashion with our meticulously crafted designer clothes!</p>
+            </div>
+            <div class="section-five-categories">
+                <div class="section-five-accessories">
+                    <img src="./assets/images/accessories.png" alt="Accessories">
+                    <h3>Accessories</h3>
+                    <p>Complete your ensemble with <br> designer accessories such as<br> handbags, scarves, belts, and hats.</p>
+                </div>
+
+                <div>
+                    <img src="./assets/images/dresses.png" alt="Dresses">
+                    <h3>Dresses</h3>
+                    <p>Explore a stunning range of designer<br> dresses, including evening gowns <br> and chic day dresses.</p>
+                </div>
+
+                <div>
+                    <img src="./assets/images/outerwear.png" alt="Outerwear">
+                    <h3>Outerwear</h3>
+                    <p>Browse luxurious designer coats, <br> jackets, and blazers to stay stylishly <br> warm during colder seasons.</p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="index-section-six">
+            <div class="section-six-inner">
+                <h2>Feedback Corner</h2>
+            <div class="feedback-group">
+                <div class="feedback" id="emilyFeedback">
+                    <img src="./assets/images/feedbackquotationmarks.png" alt="Feedback quotation marks">
+                    <h3>Emily Wilson</h3>
+                    <p>The customer experience was  exceptional from start to finish. The website is user-friendly, the checkout process was smooth, and the clothes I ordered fit perfectly. I'm beyond satisfied!</p>
+                </div>
+                <div class="feedback" id="sarahFeedback">
+                    <img src="./assets/images/feedbackquotationmarks.png" alt="Feedback quotation marks">
+                    <h3>Sarah Thompson</h3>
+                    <p>I absolutely love the quality and style of the clothing I purchased from this website. customer service was outstanding, and I received my order quickly. Highly recommended!</p>
+                </div>
+                <div class="feedback" id="oliviaFeedback">
+                    <img src="./assets/images/feedbackquotationmarks.png" alt="Feedback quotation marks">
+                    <h3>Olivia Martinez</h3>
+                    <p>I had a great experience shopping on this website. The clothes I bought are fashionable and comfortable. Highly satisfied!</p>
+                </div>
+            </div>
+                <div class="arrow-btns">
+                    <div class="arrow-left">
+                        <img src="/assets/images/left-arrow.png" alt="left arrow">
+                    </div>
+                    <div class="arrow-right">
+                        <img src="./assets/images/right-arrow.png" alt="right arrow">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-column-top">
+                <nav class="footer-left">
+                    <a href="index.html"><img src="./assets/images/Rivo-footer.png" alt="Rivo Logo"></a>
+                    <h2>Social Media</h2>
+                    <a target="_blank"  href="https://www.facebook.com"><img src="./assets/images/facebook.png" alt="Facebook"></a>
+                    <a target="_blank" href="https://www.x.com"><img src="./assets/images/Twitter.png" alt="Twitter"></a>
+                    <a target="_blank" href="https://www.instagram.com"><img src="./assets/images/Instagram.png" alt="Instagram"></a>
+                </nav>
+                <nav class="footer-shop">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Overview</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Releases</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-company">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="./pages/about.html">About Us</a></li>
+                        <li><a href="./pages/contact.html">Contact</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-email">
+                    <h5>Stay up to date</h5>
+                    <form class="email">
+                        <div class="trying">
+                    <input type="email" 
+                    name="user-email" 
+                    id="footerEmail"
+                    placeholder= "Enter your email"
+                    required
+                    ></div>
+                    <input
+                    id="email-submit"
+                    value="Submit"
+                    type="submit">
+                </form>
+                </div>
+            </div>
+            <div class="footer-column-bottom">
+                <img src="./assets/images/footer-line.png" alt="footer line">
+                <ul>
+                     <li><a href="#">Terms</a></li>
+                     <li><a href="#">Privacy</a></li>
+                     <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+    <script src="./assets/scripts/script.js"></script>
+</body>
+</html>
